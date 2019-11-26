@@ -10,7 +10,16 @@ Nella mia interfaccia ho inserito :
 *  1 JLabel che contiene l'informazione "Username" e serve a ricordare all'utente di inserire l'username.
 
 Per l'invio dei messaggi ho creato un thread e un DatagramSocket come nel client.
+
 Questa è la mia GUI : 
+
+![](https://github.com/Gianluca-Bozzo-Peano-5C/Chat-UDP/blob/master/chatUDP-master/Immagini/GUI.PNG)
+
+Dopo aver inserito l'username e cliccato su "OK", nell'area dei messaggi sarà stampato il tuo username.
+
+Ora si può inserire il messaggio desiderato e cliccare sul bottone "Send". I messaggi verranno stampati nella stessa area in cui è inserito l'username. 
+Dopo aver cliccato su send, verrà creato un datagramma che sarà spedito al server. Che poi ci rimanderà indietro e verrà stampato sul'interfaccia.
+
 
 
 
