@@ -27,3 +27,25 @@ Dopo ho inserito un controllo per verificare se la mia linkedList fosse piena o 
                 }
 
  
+Ora mostro il suo funzionamento : 
+
+Login : 
+
+
+![](https://github.com/Gianluca-Bozzo-Peano-5C/Chat-UDP/blob/master/chatUDP-master/Immagini/GUI3.PNG)
+
+Mando i dieci messaggi e poi chiudo la GUI : 
+
+
+![](https://github.com/Gianluca-Bozzo-Peano-5C/Chat-UDP/blob/master/chatUDP-master/Immagini/GUI4.PNG)
+
+Riavvio la GUI e faccio il login con lo stesso username : 
+
+
+![](https://github.com/Gianluca-Bozzo-Peano-5C/Chat-UDP/blob/master/chatUDP-master/Immagini/GUI3.PNG)
+
+Dopo di che clicco su Send lasciando vuota la casella, e riceverò indietro gli ultimi messaggio che ho mandato al server : 
+
+![](https://github.com/Gianluca-Bozzo-Peano-5C/Chat-UDP/blob/master/chatUDP-master/Immagini/GUI5.PNG)
+
+Questo è il funzionamento dell'ultima modifica richiesta che ho apportato al mio programma.
