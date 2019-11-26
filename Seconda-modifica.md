@@ -20,6 +20,8 @@ Dopo aver inserito l'username e cliccato su "OK", nell'area dei messaggi sarà s
 Ora si può inserire il messaggio desiderato e cliccare sul bottone "Send". I messaggi verranno stampati nella stessa area in cui è inserito l'username. 
 Dopo aver cliccato su send, verrà creato un datagramma che sarà spedito al server. Che poi ci rimanderà indietro e verrà stampato sul'interfaccia.
 
+![](https://github.com/Gianluca-Bozzo-Peano-5C/Chat-UDP/blob/master/chatUDP-master/Immagini/GUI2.PNG)
+
 
 
 
