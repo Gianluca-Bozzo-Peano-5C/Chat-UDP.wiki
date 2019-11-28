@@ -1,7 +1,9 @@
 # Descrizione esperienza
 L'obbiettivo di questa esperienza di  laboratorio è creare una chat formata da diversi client che comunicano tramite l'utilizzo di un server. I progetti da me utilizzati sono stati presi dal progetto del prof Palitto.
 Il progetto iniziale è cosi strutturato:
+
 Server formato dalle classi : ServerUDPEcho e UDPEcho;
+
 Client formato dalle classi : ChatUDPClient,ReceiveFromServerAndPrint SendUserInputToServer;
 # Socket
 Un socket è l'insieme di un indirizzo IP e di una Porta.
